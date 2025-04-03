@@ -1,34 +1,92 @@
-*{
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box; /* Ensures proper sizing */
 }
-#main{
-  background-color: aquamarine;
-  width: 100vw;
-  height: 8vh;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+
+#main {
+    min-height: 100vh; /* Prevents unwanted scroll on mobile */
+    width: 100%;
+    position: relative;
 }
-#logo{
-    font-size: 1.5vw;
+
+#nav {
+    width: 100vw;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10px;
+}
+
+#logo {
+    font-size: 4vh;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    padding: 0px 10px;
 }
-#menu{
+
+#menu {
     display: flex;
     gap: 3vw;
-    padding: 0vh;
 }
-#menu i{
+
+#menu i {
     font-size: 1.8vh;
-    font-weight: 600;
+    font-weight: 800;
     display: none;
+    align-items: center;
+    cursor: pointer; /* Makes it interactive */
 }
 
+.content {
+    height: calc(100% - 100px);
+    width: 100%;
+    background-color: rgb(222, 155, 135);
+    display: flex;
+}
 
-@media (max-width: 650px){
-    #menu{
-        
+#left {
+    height: 100%;
+    width: 50%;
+    background-color: blue;
+    padding: 7vh 5vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#right {
+    height: 100%;
+    width: 50%;
+    background-color: red;
+}
+
+#left h1 {
+    font-size: 1.5vw;
+}
+
+#left h1 span {
+    color: aqua;
+}
+
+/* Responsive Design */
+@media (max-width: 650px) {
+    #menu h4 {
+        display: none;
+    }
+    
+    #menu i {
+        display: block;
+        padding: 0 10px;
+        font-size: 3vh;
+    }
+
+    .content {
+        flex-direction: column; /* Stacks left & right divs */
+        height: calc(100% - 100px);
+    }
+
+    #left, #right {
+        height: 50%;
+        width: 100%;
     }
 }
