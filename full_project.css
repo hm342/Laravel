@@ -5,7 +5,7 @@
 }
 
 #main {
-    min-height: 100vh; /* Prevents unwanted scroll on mobile */
+    height: 100vh; /* Prevents unwanted scroll on mobile */
     width: 100%;
     position: relative;
 }
@@ -22,11 +22,13 @@
 #logo {
     font-size: 4vh;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-left: 5vw;
 }
 
 #menu {
     display: flex;
     gap: 3vw;
+    padding-right: 3vw;
 }
 
 #menu i {
@@ -40,53 +42,90 @@
 .content {
     height: calc(100% - 100px);
     width: 100%;
-    background-color: rgb(222, 155, 135);
     display: flex;
 }
 
 #left {
     height: 100%;
     width: 50%;
-    background-color: blue;
-    padding: 7vh 5vw;
-    display: flex;
+    padding: 1.5vh 5vw;
     align-items: center;
     justify-content: center;
 }
 
-#right {
-    height: 100%;
-    width: 50%;
-    background-color: red;
-}
-
 #left h1 {
-    font-size: 1.5vw;
+    font-size: 4vw;
 }
 
 #left h1 span {
-    color: aqua;
+    color: rgb(131, 250, 210);
 }
+#left p{
+    font-size: 1.5vw;
+    padding: 50px 0px;
+}
+#left button{
+        padding: 1.5vh 3vw;
+        font-size: 1.5vw;
+        background-color: rgb(151, 253, 219);
+        border-radius: 10px;
+}
+#right{
+    height: 100%;
+    width:50%;
+}
+#right img{
+    height: 90%;
+    width: 90%;
+}
+
 
 /* Responsive Design */
 @media (max-width: 650px) {
     #menu h4 {
         display: none;
     }
-    
+    #nav{
+        height: 10vh;
+        align-items: center;
+    }
+    #logo{
+        padding: 0px 1.5vw;
+    }
     #menu i {
         display: block;
-        padding: 0 10px;
+        padding: 0 1.5vw;
         font-size: 3vh;
     }
-
     .content {
+        display: flex;
         flex-direction: column; /* Stacks left & right divs */
         height: calc(100% - 100px);
+        align-items: center;
+
+    #left{
+        padding: 0vh 1.2vh;
+        height: 50%;
+        width: 100%;
+    }
+    #left h1{
+        font-size: 6vw;
+        padding: 1.2vh 1vw;
+    }
+    #left p{
+        padding: 1.4vh 1vw;
+        font-size: 3vw;
+    }
+    #left button{
+        padding: 1.2vh 4vw;
+        font-size: 5vw;
+    }
+
     }
 
     #left, #right {
         height: 50%;
         width: 100%;
     }
+
 }
