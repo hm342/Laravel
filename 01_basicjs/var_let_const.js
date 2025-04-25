@@ -17,7 +17,7 @@
 
 //    let: Declares variables with block scope, allowing updates but not re-declaration within the same block.
 
-//      = let is a braces ((),{},[]) or block scoper scoped keyword you can re-declare same variable in same bracket and 
+//      = let is a braces ((),{},[]) or block scoped keyword you can re-declare same variable in same bracket and 
 //      you can not use that variable out of the braces and you can not change value of that variable out of braces but you 
 //      can change the value of that variable under the braces 
 
