@@ -13,18 +13,24 @@
 
 /* 
   PRIMITIVE DATATYPE
+
+  it has 7 type 
+
+
  1. number => 2 to thr power 53 the range of number datatype
- 2. bigint
+ 2. bigint   // use for big values
  3. string => ""
  4. boolean => true/false
  5. null => standalone value means empty value
  6. undefined => value is not assigned
  7. symble => use for uniqueness
-*/
- /*
-  OBJECT
-  
  */
+
+ // Reference (non premitive)  this value can direct use by reference
+
+ //  array, object, function
+
+
  
  // let age = null;
 // console.log(typeof null); we got output object
@@ -62,12 +68,12 @@
 //console.log(booleanIslogin)
 
 // 1 => true
-//"" => false
+// 0- => false
 
 // string conversion 
 
-let type = 33
+//let type = 33
 
-let convert = String(type)
-console.log(typeof convert); // converted in string
-console.log(convert);  // 33
+//let convert = String(type)
+//console.log(typeof convert); // converted in string
+//console.log(convert);  // 33
