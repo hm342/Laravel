@@ -77,3 +77,9 @@
 //let convert = String(type)
 //console.log(typeof convert); // converted in string
 //console.log(convert);  // 33
+
+let number = 10
+let convert = String(number)
+console.log(convert);
+
+console.log(typeof number)
