@@ -1,6 +1,6 @@
 "use strict";  //treate all js code as newer version
 
-//alert("hello")  // we are using nodejs not browser
+//alert("hello")  // we are using nodejs not browser so it will not work
 
 
 

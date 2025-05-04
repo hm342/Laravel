@@ -47,4 +47,18 @@ handleobject({
     price:399
 })
 
-cons
+
+
+const mynewarray = [200,300,500,344,400]
+function handelarray(getarray){
+    return getarray[1]
+}
+console.log(handelarray(mynewarray))
+
+
+
+
+function handlearrayfunction(passarray){
+    return passarray[0]
+}
+console.log(handlearrayfunction([200,300,400,500]))
