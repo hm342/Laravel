@@ -85,3 +85,5 @@ const coading = ['js','py','ruby','c','c++']
     
 // })
 
+ console.log(item)
+
