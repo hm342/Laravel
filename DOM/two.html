@@ -1,11 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dreating element</title>
 </head>
+
 <body style="background-color: #212121; color: #fff;">
-    
+
+    <ul>
+        <li class="language">
+        <li>javascript</li>
+        </li>
+    </ul>
+
 </body>
+<script>
+    // const div = document.createElement('div')
+    // console.log(div);
+    // div.setAttribute('title','new')
+    // div.id = Math.round(Math.random()*10 + 1)
+    // div.className= "new1"
+    // const addelement = document.createTextNode('harshit')
+
+    // div.appendChild(addelement)
+
+    // document.body.appendChild(div)
+    function addlang(Langname) {
+        const li = document.createElement('li')
+        li.innerHTML = `${Langname}`
+        document.querySelector('.language').appendChild(li)
+    }
+
+     addlang("python");
+     addlang("typescript");
+
+    function optcode(Langname) {
+        const li = document.createElement('li')
+        li.appendChild(document.createTextNode(Langname))
+        document.querySelector('.language').appendChild(li)
+    }
+     optcode('c++')
+
+    const secondlang = document.querySelector('li:nth-child(2)')
+    const newli = document.createElement('li')
+    newli.textContent = "script"
+
+     secondlang.replaceWith(newli)
+
+     const newlang = document.querySelector("li:first-child")
+     newlang.outerHTML = '<li>javascript</li>'
+
+     const lastlang = document.querySelector("li:last-child")
+
+     lastlang.remove();
+ </script>
+
 </html>
